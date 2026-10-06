@@ -1,11 +1,3 @@
-# AstroMarketer: planning dashboard
+# AstroMarketer
 
-All performance figures, account IDs and campaign structure are synthetic examples, not actual advertiser results. Original public ad content was inspected on 2 October 2026.
-
-The previous calendar month is selected and locked. Sample figures repeat across month changes and are not live reporting. Browser-local edits are isolated per company. No Meta API or live account changes.
-
-Result labels are user-requested presentation text, not a claim about the source ad conversion event. Source destinations are from the supplied CSV.
-
-Source: https://www.facebook.com/ads/library/?id=1104552768682956
-
-Available source media and copy are packaged locally. Advertiser claims are reproduced, not independently verified.
+Performance and account identities are synthetic planning data, not actual advertiser results. Public Ads Library copy and media retain their source identifiers in SOURCE.json. Existing modeled parent totals are distributed unevenly across creatives, with recomputed result costs. The previous calendar month rolls with the browser date; no live Meta connection. Browser-local metric edits are preserved.
