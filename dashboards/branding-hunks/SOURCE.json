@@ -1,0 +1,58 @@
+{
+  "company": "Branding HUNKS",
+  "website": "https://www.brandinghunks.com/",
+  "observedDate": "2026-11-27",
+  "sourceType": "company-website",
+  "performance": "Modeled planning figures, not actual advertiser results",
+  "creativeProvenance": "Website media with authored service-based copy; no verified Meta Library IDs",
+  "creatives": [
+    {
+      "sourceUrl": "https://www.brandinghunks.com/assets/Jeena%20Seekho-DNo39GoQ.png",
+      "kind": "image",
+      "headline": "Build a cohesive brand story",
+      "copy": "Explore brand growth campaigns with Branding HUNKS. Discuss your audience, goals and next creative brief with the team.",
+      "cta": "LEARN_MORE",
+      "sourceKey": "branding-hunks-website-1",
+      "sourceNote": "Company website media; original service-based planning copy. Not verified as a live Meta ad."
+    },
+    {
+      "sourceUrl": "https://www.brandinghunks.com/assets/Sanoire-CkKDbbJ6.png",
+      "kind": "image",
+      "headline": "Creative direction for ambitious brands",
+      "copy": "Build a consistent creative plan around your business. Explore Branding HUNKS's services and find an approach that fits your next campaign.",
+      "cta": "LEARN_MORE",
+      "sourceKey": "branding-hunks-website-2",
+      "sourceNote": "Company website media; original service-based planning copy. Not verified as a live Meta ad."
+    },
+    {
+      "sourceUrl": "https://www.brandinghunks.com/assets/Proads-DMJUBHa8.png",
+      "kind": "image",
+      "headline": "Content for your next product launch",
+      "copy": "Turn your next campaign idea into a focused production brief. Discover Branding HUNKS and start a conversation about your brand.",
+      "cta": "LEARN_MORE",
+      "sourceKey": "branding-hunks-website-3",
+      "sourceNote": "Company website media; original service-based planning copy. Not verified as a live Meta ad."
+    },
+    {
+      "sourceUrl": "https://www.brandinghunks.com/assets/BE%20U%20Natural-C8J5JVxN.png",
+      "kind": "image",
+      "headline": "Commercial storytelling for your brand",
+      "copy": "Looking for a creative partner? Visit Branding HUNKS to explore their work and discuss your next project.",
+      "cta": "LEARN_MORE",
+      "sourceKey": "branding-hunks-website-4",
+      "sourceNote": "Company website media; original service-based planning copy. Not verified as a live Meta ad."
+    }
+  ],
+  "media": {
+    "assets/company-media/3-image.png": "1382946314bd53cbbf5544a924d80a8ff2cb5f176fe751f552de452a4c1c2c69",
+    "assets/company-media/0-pageAvatar.png": "ada029f79404679e7e79ebdb544fa757f1fe8aa4e7239e608c6fde0bd8fb0c35",
+    "assets/company-media/1-pageAvatar.png": "ada029f79404679e7e79ebdb544fa757f1fe8aa4e7239e608c6fde0bd8fb0c35",
+    "assets/company-media/2-image.png": "5b67d4e0a9b130d94c8dd45f31321a50233f2ee6b2de6e590d79b4551ecf59de",
+    "assets/company-media/3-pageAvatar.png": "ada029f79404679e7e79ebdb544fa757f1fe8aa4e7239e608c6fde0bd8fb0c35",
+    "assets/company-media/accountImage.png": "ada029f79404679e7e79ebdb544fa757f1fe8aa4e7239e608c6fde0bd8fb0c35",
+    "assets/company-media/2-pageAvatar.png": "ada029f79404679e7e79ebdb544fa757f1fe8aa4e7239e608c6fde0bd8fb0c35",
+    "assets/company-media/1-image.png": "0dd030fd6b4f26237e25519d8f8aca04c325f99031a08e7d395a0df182c32652",
+    "assets/company-media/profileImage.png": "ada029f79404679e7e79ebdb544fa757f1fe8aa4e7239e608c6fde0bd8fb0c35",
+    "assets/company-media/0-image.png": "fccec3487966b4015a194a22862d35aac1e6c3dd4a5043165ed5443fd57a6076"
+  }
+}

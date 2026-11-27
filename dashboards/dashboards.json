@@ -181,5 +181,41 @@
     "libraryId": "1415581327174515",
     "creativeCount": 4,
     "landingPageUrl": "https://www.salestrail.io/book-demo"
+  },
+  {
+    "company": "Vybepop",
+    "slug": "vybepop",
+    "category": "Digital marketing and creative agency",
+    "sourceAvailable": true,
+    "sourceType": "company-website",
+    "creativeCount": 4,
+    "landingPageUrl": "https://www.vybepop.com/"
+  },
+  {
+    "company": "Creative Chaos",
+    "slug": "creative-chaos",
+    "category": "Content creation and performance marketing",
+    "sourceAvailable": true,
+    "sourceType": "company-website",
+    "creativeCount": 4,
+    "landingPageUrl": "https://thecreativechaos.in/"
+  },
+  {
+    "company": "Traffic Media",
+    "slug": "traffic-media",
+    "category": "UGC and video production agency",
+    "sourceAvailable": true,
+    "sourceType": "company-website",
+    "creativeCount": 4,
+    "landingPageUrl": "https://www.trafficmedia.co.in/"
+  },
+  {
+    "company": "Branding HUNKS",
+    "slug": "branding-hunks",
+    "category": "Branding, video and performance marketing",
+    "sourceAvailable": true,
+    "sourceType": "company-website",
+    "creativeCount": 4,
+    "landingPageUrl": "https://www.brandinghunks.com/"
   }
 ]

@@ -1,0 +1,58 @@
+{
+  "company": "Vybepop",
+  "website": "https://www.vybepop.com/",
+  "observedDate": "2026-11-27",
+  "sourceType": "company-website",
+  "performance": "Modeled planning figures, not actual advertiser results",
+  "creativeProvenance": "Website media with authored service-based copy; no verified Meta Library IDs",
+  "creatives": [
+    {
+      "sourceUrl": "https://www.vybepop.com/storage/newservices/thumbnail/1q9nGkPD3dDlouEpRKGCrxMU2ukG0FY4bSe8g7nC.webp",
+      "kind": "image",
+      "headline": "Social media that starts conversations",
+      "copy": "Explore digital brand growth with Vybepop. Discuss your audience, goals and next creative brief with the team.",
+      "cta": "LEARN_MORE",
+      "sourceKey": "vybepop-website-1",
+      "sourceNote": "Company website media; original service-based planning copy. Not verified as a live Meta ad."
+    },
+    {
+      "sourceUrl": "https://www.vybepop.com/storage/newservices/thumbnail/LJ9cMNU3kArXDEnzn8gWwFlTj6Ut0v8LDoSCPU3R.webp",
+      "kind": "image",
+      "headline": "Content built around your brand",
+      "copy": "Build a consistent creative plan around your business. Explore Vybepop's services and find an approach that fits your next campaign.",
+      "cta": "LEARN_MORE",
+      "sourceKey": "vybepop-website-2",
+      "sourceNote": "Company website media; original service-based planning copy. Not verified as a live Meta ad."
+    },
+    {
+      "sourceUrl": "https://www.vybepop.com/storage/newservices/thumbnail/YGaILV5VY8gCjR4AT4ULwPmwpbMhAWciQz4rLby8.webp",
+      "kind": "image",
+      "headline": "Make your brand recognizable",
+      "copy": "Turn your next campaign idea into a focused production brief. Discover Vybepop and start a conversation about your brand.",
+      "cta": "LEARN_MORE",
+      "sourceKey": "vybepop-website-3",
+      "sourceNote": "Company website media; original service-based planning copy. Not verified as a live Meta ad."
+    },
+    {
+      "sourceUrl": "https://www.vybepop.com/storage/newservices/thumbnail/INQdJOOAy2kuv6Azs992vxRpj6Mr4Oh0YABRSJs5.webp",
+      "kind": "image",
+      "headline": "Bring your brand story to video",
+      "copy": "Looking for a creative partner? Visit Vybepop to explore their work and discuss your next project.",
+      "cta": "LEARN_MORE",
+      "sourceKey": "vybepop-website-4",
+      "sourceNote": "Company website media; original service-based planning copy. Not verified as a live Meta ad."
+    }
+  ],
+  "media": {
+    "assets/company-media/0-pageAvatar.png": "b81f897fe41d94e48fb84d189538f4221bb985e61e1ff3b0c0f786659e715396",
+    "assets/company-media/0-image.webp": "ad1523858c3caaa7841a2117dc8294e8742d243a4262f64eefdde65db220f3b1",
+    "assets/company-media/1-pageAvatar.png": "b81f897fe41d94e48fb84d189538f4221bb985e61e1ff3b0c0f786659e715396",
+    "assets/company-media/3-pageAvatar.png": "b81f897fe41d94e48fb84d189538f4221bb985e61e1ff3b0c0f786659e715396",
+    "assets/company-media/accountImage.png": "b81f897fe41d94e48fb84d189538f4221bb985e61e1ff3b0c0f786659e715396",
+    "assets/company-media/2-image.webp": "e23739482ac86a3d82cab17699e904cd0d40eafa783a624c62a8268650f712b6",
+    "assets/company-media/2-pageAvatar.png": "b81f897fe41d94e48fb84d189538f4221bb985e61e1ff3b0c0f786659e715396",
+    "assets/company-media/1-image.webp": "4a06e0e04492ccc5c37f05380c4754006dcf115d38379e58d7a135149e94ab96",
+    "assets/company-media/profileImage.png": "b81f897fe41d94e48fb84d189538f4221bb985e61e1ff3b0c0f786659e715396",
+    "assets/company-media/3-image.webp": "4a06e0e04492ccc5c37f05380c4754006dcf115d38379e58d7a135149e94ab96"
+  }
+}

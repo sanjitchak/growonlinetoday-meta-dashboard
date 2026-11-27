@@ -1,0 +1,62 @@
+{
+  "company": "Traffic Media",
+  "website": "https://www.trafficmedia.co.in/",
+  "observedDate": "2026-11-27",
+  "sourceType": "company-website",
+  "performance": "Modeled planning figures, not actual advertiser results",
+  "creativeProvenance": "Website media with authored service-based copy; no verified Meta Library IDs",
+  "creatives": [
+    {
+      "sourceUrl": "https://cdn.prod.website-files.com/695a931729166e3fc10e683a%2F69bbd41542b01887d6532f95_Video%201_mp4.mp4",
+      "kind": "video",
+      "headline": "Creator-led video for your brand",
+      "copy": "Explore creator video campaigns with Traffic Media. Discuss your audience, goals and next creative brief with the team.",
+      "cta": "LEARN_MORE",
+      "sourceKey": "traffic-media-website-1",
+      "sourceNote": "Company website media; original service-based planning copy. Not verified as a live Meta ad."
+    },
+    {
+      "sourceUrl": "https://cdn.prod.website-files.com/695a931729166e3fc10e683a%2F69bbce09a213241ad3482894_Video%202_mp4.mp4",
+      "kind": "video",
+      "headline": "Short-form content with a clear hook",
+      "copy": "Build a consistent creative plan around your business. Explore Traffic Media's services and find an approach that fits your next campaign.",
+      "cta": "LEARN_MORE",
+      "sourceKey": "traffic-media-website-2",
+      "sourceNote": "Company website media; original service-based planning copy. Not verified as a live Meta ad."
+    },
+    {
+      "sourceUrl": "https://cdn.prod.website-files.com/695a931729166e3fc10e683a%2F69bbd6fb881cd865f2f20804_Video%203_mp4.mp4",
+      "kind": "video",
+      "headline": "Your next launch in motion",
+      "copy": "Turn your next campaign idea into a focused production brief. Discover Traffic Media and start a conversation about your brand.",
+      "cta": "LEARN_MORE",
+      "sourceKey": "traffic-media-website-3",
+      "sourceNote": "Company website media; original service-based planning copy. Not verified as a live Meta ad."
+    },
+    {
+      "sourceUrl": "https://cdn.prod.website-files.com/695a931729166e3fc10e683a%2F69bbd78c2b500ec56387c459_Video%204_mp4.mp4",
+      "kind": "video",
+      "headline": "Plan your next video campaign",
+      "copy": "Looking for a creative partner? Visit Traffic Media to explore their work and discuss your next project.",
+      "cta": "LEARN_MORE",
+      "sourceKey": "traffic-media-website-4",
+      "sourceNote": "Company website media; original service-based planning copy. Not verified as a live Meta ad."
+    }
+  ],
+  "media": {
+    "assets/company-media/1-video.mp4": "98930cc6fc9f19b75158c5090c11f0c11f0fe9ffbdc6be3b904867f95e9ce39a",
+    "assets/company-media/3-image.jpg": "2858c148d77583d03eb2a69a43aabb8d407423213281334939e59ea9fd968ed3",
+    "assets/company-media/0-pageAvatar.png": "120eeec965af9c88b5ed5f7e598199822ba9a78b82a04042aa701c906565ee05",
+    "assets/company-media/1-pageAvatar.png": "120eeec965af9c88b5ed5f7e598199822ba9a78b82a04042aa701c906565ee05",
+    "assets/company-media/2-image.jpg": "2dbd0ae2e56e1c3e30fd92d5e68b7b0ee478cbc1f92bad68f526656e2321f7da",
+    "assets/company-media/3-pageAvatar.png": "120eeec965af9c88b5ed5f7e598199822ba9a78b82a04042aa701c906565ee05",
+    "assets/company-media/0-video.mp4": "6bd28b291db1990aff6ee93575b7853d3d988cbdcafcc542c8120f9d2a405bb3",
+    "assets/company-media/accountImage.png": "120eeec965af9c88b5ed5f7e598199822ba9a78b82a04042aa701c906565ee05",
+    "assets/company-media/2-pageAvatar.png": "120eeec965af9c88b5ed5f7e598199822ba9a78b82a04042aa701c906565ee05",
+    "assets/company-media/3-video.mp4": "b68329649d3af5bb87c309f960d23140acbc1c779c492ee6109396bd755727d2",
+    "assets/company-media/1-image.jpg": "777263054fba5afe0d5c365c6ecaf1cc1cd8c69aa86e7d0737d682f712abe15a",
+    "assets/company-media/profileImage.png": "120eeec965af9c88b5ed5f7e598199822ba9a78b82a04042aa701c906565ee05",
+    "assets/company-media/0-image.jpg": "e538da538cb0c7f4069ba91d770fc11bd9945324bd9bb299910ddb8740e90581",
+    "assets/company-media/2-video.mp4": "1abaf67acfc352bc4a3ffcc652202edd5cb9e5d491e30feb4fccf197f03c271b"
+  }
+}
