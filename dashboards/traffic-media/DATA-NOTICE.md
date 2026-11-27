@@ -1,3 +1,3 @@
 # Traffic Media
 
-Account identities and performance are modeled planning data, not actual advertiser results. Four previews use company-website media with original service-based planning copy; they are not verified live Meta ads. Source URLs and media hashes are recorded in SOURCE.json. Reporting rolls to the previous calendar month; figures are not fetched from Meta. Actions and edits remain browser-local.
+Creative video, copy, headline and CTA come from the documented public Ads Library records observed 27 November 2026. Account IDs and performance remain modeled planning data, not advertiser reporting. Last month is a rolling display period, not verified historical delivery; Traffic Media source ads began on 22 November. Only verified records are included: four Vybepop, four Creative Chaos, three Traffic Media and one Branding HUNKS. Website artwork is no longer referenced by previews. Browser-local edits are preserved.

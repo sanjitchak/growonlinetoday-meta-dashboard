@@ -31,6 +31,23 @@ if(company.presetName!=='sanjit'){presets[company.presetName]=presets.sanjit;del
 if(Array.isArray(company.defaultColumns)){const valid=company.defaultColumns.filter(k=>columns.some(c=>c[0]===k));if(valid.length)presets[company.presetName]=[...new Set(valid)];}
 let saved;try{saved=JSON.parse(localStorage.getItem(STORAGE)||'null')}catch{}
 let data=saved?.data||structuredClone(reference);
+// Opt-in source replacement: refresh untouched fields and retire only unchanged rows.
+// Local copy, metrics, status and draft edits always take precedence.
+if(saved?.data&&company.creativeSourceRefresh){
+ const refresh=company.creativeSourceRefresh;
+ for(const old of refresh.previousAds||[]){
+  const row=data.ads.find(r=>r.metaId===old.metaId&&r.source!=='local');if(!row)continue;
+  const next=reference.ads.find(r=>r.metaId===old.metaId);
+  if(next){
+   for(const key of ['Ad name','image','imageSource'])if(String(row[key]??'')===String(old[key]??'')){if(next[key]===undefined)delete row[key];else row[key]=next[key];}
+   if(row.name===old['Ad name'])row.name=next.name;
+  }else{
+   const derived=new Set(['id','name','delivery','on','source','parentId']);
+   const untouched=Object.entries(old).every(([k,v])=>['Reporting starts','Reporting ends'].includes(k)||JSON.stringify(row[k])===JSON.stringify(v))&&Object.keys(row).every(k=>Object.hasOwn(old,k)||derived.has(k))&&row.name===old['Ad name']&&row.on===true&&row.delivery==='Active'&&!saved.pending?.some(p=>p.id===row.id);
+   if(untouched)data.ads=data.ads.filter(r=>r!==row);
+  }
+ }
+}
 // Upgrade untouched modeled creative metrics only; never replace edited values.
 if(saved?.data&&company.demoPerformance===true){for(const source of reference.ads){const row=data.ads?.find(r=>r.id===source.id);const previous=source.previousModeledPerformance;if(!row||!previous||row.modeledPerformanceVersion===source.modeledPerformanceVersion)continue;if(Object.entries(previous).every(([k,v])=>String(row[k]??'')===String(v??''))){for(const k of Object.keys(previous))row[k]=source[k];row.modeledPerformanceVersion=source.modeledPerformanceVersion;row.performanceSource=source.performanceSource;}}}
 // Add verified source identity fields to old browser saves without overwriting local edits.

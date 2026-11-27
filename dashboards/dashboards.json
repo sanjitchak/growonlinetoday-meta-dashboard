@@ -187,35 +187,43 @@
     "slug": "vybepop",
     "category": "Digital marketing and creative agency",
     "sourceAvailable": true,
-    "sourceType": "company-website",
+    "sourceType": "meta-ads-library",
     "creativeCount": 4,
-    "landingPageUrl": "https://www.vybepop.com/"
+    "landingPageUrl": "https://www.vybepop.com/",
+    "section": "new-agencies",
+    "libraryId": "28142067525477314"
   },
   {
     "company": "Creative Chaos",
     "slug": "creative-chaos",
     "category": "Content creation and performance marketing",
     "sourceAvailable": true,
-    "sourceType": "company-website",
+    "sourceType": "meta-ads-library",
     "creativeCount": 4,
-    "landingPageUrl": "https://thecreativechaos.in/"
+    "landingPageUrl": "https://thecreativechaos.in/",
+    "section": "new-agencies",
+    "libraryId": "1574960041325891"
   },
   {
     "company": "Traffic Media",
     "slug": "traffic-media",
     "category": "UGC and video production agency",
     "sourceAvailable": true,
-    "sourceType": "company-website",
-    "creativeCount": 4,
-    "landingPageUrl": "https://www.trafficmedia.co.in/"
+    "sourceType": "meta-ads-library",
+    "creativeCount": 3,
+    "landingPageUrl": "https://www.trafficmedia.co.in/",
+    "section": "new-agencies",
+    "libraryId": "1178017314569893"
   },
   {
     "company": "Branding HUNKS",
     "slug": "branding-hunks",
     "category": "Branding, video and performance marketing",
     "sourceAvailable": true,
-    "sourceType": "company-website",
-    "creativeCount": 4,
-    "landingPageUrl": "https://www.brandinghunks.com/"
+    "sourceType": "meta-ads-library",
+    "creativeCount": 1,
+    "landingPageUrl": "https://www.brandinghunks.com/",
+    "section": "new-agencies",
+    "libraryId": "1109683578616075"
   }
 ]
