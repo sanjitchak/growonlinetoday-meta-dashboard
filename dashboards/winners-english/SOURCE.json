@@ -1,0 +1,40 @@
+{
+  "company": "Winners English Academy",
+  "website": "https://winnersenglishacademy.com/",
+  "sourceType": "meta-ads-library",
+  "performance": "Account IDs and performance are modeled planning data. The date range rolls to the last calendar month. Ads were observed separately on 18 December 2026 and may have started after the reporting period. Edits stay in this browser.",
+  "creatives": [
+    {
+      "page": "Winners Education",
+      "libraryId": "2739818043141480",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=2739818043141480",
+      "observedDate": "2026-12-18",
+      "startedRunning": "2026-12-12",
+      "copy": "🚫 Don't join another English course before reading this.\n\nEvery learner has a different starting point.\n\n🗣️ Some struggle with sentence formation.\n💭 Some understand English but can't speak confidently.\n💼 Some need interview preparation.\n🎯 Others need professional communication.\n\nThat's why we created our 1-to-1 English Masterclass.\n\n✅ Understand exactly what's stopping your English.\n🗺️ Get a personalised learning roadmap.\n⏳ Know how long your improvement is likely to take.\n👨‍🏫 Receive expert guidance before investing in any course.\n\n🎟️ Book your personalised Masterclass today!",
+      "headline": "Winners Education",
+      "description": "",
+      "cta": "BOOK_NOW",
+      "url": "https://winnersenglishacademy.com/",
+      "video": "2739818043141480.mp4"
+    },
+    {
+      "page": "Winners Education",
+      "libraryId": "2780987658998629",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=2780987658998629",
+      "observedDate": "2026-12-18",
+      "startedRunning": "2026-12-12",
+      "copy": "🚫 Don't join another English course before reading this.\n\nEvery learner has a different starting point.\n\n🗣️ Some struggle with sentence formation.\n💭 Some understand English but can't speak confidently.\n💼 Some need interview preparation.\n🎯 Others need professional communication.\n\nThat's why we created our 1-to-1 English Masterclass.\n\n✅ Understand exactly what's stopping your English.\n🗺️ Get a personalised learning roadmap.\n⏳ Know how long your improvement is likely to take.\n👨‍🏫 Receive expert guidance before investing in any course.\n\n🎟️ Book your personalised Masterclass today!",
+      "headline": "🚀 Get Your Personalised English Learning Roadmap",
+      "description": "👨‍🏫 Personalised guidance. 🗺️ Clear roadmap. ⏳ Limited slots.",
+      "cta": "BOOK_NOW",
+      "url": "https://winnersenglishacademy.com/",
+      "video": "2780987658998629.mp4"
+    }
+  ],
+  "media": {
+    "assets/company-media/1-video.mp4": "558e3ae923d9a929bd4871e681dba34a82338fa9b33fb3746ec4d00f3e5da748",
+    "assets/company-media/0-video.mp4": "00a6025ea5d5a9e1183f5ad94f7c0c97ce701b78d03b9cb06b372f2fc17fb7ec",
+    "assets/company-media/1-image.jpg": "ec36caad78ad2c4bf2f542b7f2e70e59df8a6750ebcbb3ea23786536fa3220b1",
+    "assets/company-media/0-image.jpg": "3b6f06fcb8d69c0bb463b4d9d7c2f117d41146d2e003d6d2aaf147ce9edc7be2"
+  }
+}

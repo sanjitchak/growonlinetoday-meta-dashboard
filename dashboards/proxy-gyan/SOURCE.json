@@ -1,0 +1,40 @@
+{
+  "company": "Proxy Gyan",
+  "website": "https://lp.proxygyan.com/",
+  "sourceType": "meta-ads-library",
+  "performance": "Account IDs and performance are modeled planning data. The date range rolls to the last calendar month. Ads were observed separately on 18 December 2026 and may have started after the reporting period. Edits stay in this browser.",
+  "creatives": [
+    {
+      "page": "Proxy Gyan",
+      "libraryId": "1715796113288601",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=1715796113288601",
+      "observedDate": "2026-12-18",
+      "startedRunning": "2026-12-11",
+      "copy": "",
+      "headline": "1-On-1 UPSC Mentoring",
+      "description": "Personal 1-On-1 UPSC mentorship for CSE 2027 & 2028: a dedicated mentor, personalized timetable and daily supervision. Book a free counselling call.",
+      "cta": "LEARN_MORE",
+      "url": "https://lp.proxygyan.com/",
+      "video": "1715796113288601.mp4"
+    },
+    {
+      "page": "Proxy Gyan",
+      "libraryId": "3690046807843186",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=3690046807843186",
+      "observedDate": "2026-12-18",
+      "startedRunning": "2026-12-14",
+      "copy": "Content is plenty, but consolidation is missing. Let's bring Pace, Structure, and Accountability to your UPSC Prep with our 1-On-1 Mentorship. Limited seats only!",
+      "headline": "1-On-1 UPSC Mentoring",
+      "description": "Personal 1-On-1 UPSC mentorship for CSE 2027 & 2028: a dedicated mentor, personalized timetable and daily supervision. Book a free counselling call.",
+      "cta": "LEARN_MORE",
+      "url": "https://lp.proxygyan.com/",
+      "video": "3690046807843186.mp4"
+    }
+  ],
+  "media": {
+    "assets/company-media/1-video.mp4": "d2b320cbfdb65b87feac450bd349ea092d2d8be7d6ca97eef68f4dba65a3eb47",
+    "assets/company-media/0-video.mp4": "73087201f77e85e7a12f8cfa3c7cd47e66cd4e5bc6a66fc99cebf568106ea9fb",
+    "assets/company-media/1-image.jpg": "36e52049aeef64cf21a9e571eef6fdc37335671caf0c125d6cdb17336c42f34b",
+    "assets/company-media/0-image.jpg": "d09a2a956207e6cebd6d34bf62a24cf1e90e52e6d76f2e72926b495440d3ab50"
+  }
+}

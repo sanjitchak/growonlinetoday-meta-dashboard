@@ -227,53 +227,53 @@
     "libraryId": "1109683578616075"
   },
   {
-    "company": "Narinder Juneja",
-    "slug": "narinder-juneja",
-    "category": "Astrology coach",
+    "company": "Astro Sutra by Megha",
+    "slug": "astro-sutra-megha",
+    "category": "Astrology coach · Private appointment",
     "sourceAvailable": true,
     "sourceType": "meta-ads-library",
     "creativeCount": 4,
-    "landingPageUrl": "https://goastrotalk.com/learn-astrology",
+    "landingPageUrl": "https://astrosutrabymegha.com/appointment/",
     "section": "coaches"
   },
   {
-    "company": "Udayan Adhye Academy",
-    "slug": "udayan-adhye",
-    "category": "Finance coach",
-    "sourceAvailable": true,
-    "sourceType": "meta-ads-library",
-    "creativeCount": 4,
-    "landingPageUrl": "https://udayanadhye.academy/mmm-meta/",
-    "section": "coaches"
-  },
-  {
-    "company": "La Excellence IAS",
-    "slug": "laex-bangalore",
-    "category": "UPSC training coach",
+    "company": "Anuj Gupta",
+    "slug": "anuj-gupta",
+    "category": "Finance coach · Video training",
     "sourceAvailable": true,
     "sourceType": "meta-ads-library",
     "creativeCount": 3,
-    "landingPageUrl": "https://laex.in/bangalore-lp-2026/",
+    "landingPageUrl": "https://10xtaginvestments.in/lp",
     "section": "coaches"
   },
   {
-    "company": "Sconish Club",
-    "slug": "sconish-club",
-    "category": "Spoken English coach",
+    "company": "Proxy Gyan",
+    "slug": "proxy-gyan",
+    "category": "UPSC training coach · Counselling call",
     "sourceAvailable": true,
     "sourceType": "meta-ads-library",
-    "creativeCount": 3,
-    "landingPageUrl": "https://system.sconish.com/v1",
+    "creativeCount": 2,
+    "landingPageUrl": "https://lp.proxygyan.com/",
     "section": "coaches"
   },
   {
-    "company": "Rahul Dongre",
-    "slug": "rahul-dongre",
-    "category": "Mindset coach",
+    "company": "Winners English Academy",
+    "slug": "winners-english",
+    "category": "Spoken English coach · 1:1 assessment",
+    "sourceAvailable": true,
+    "sourceType": "meta-ads-library",
+    "creativeCount": 2,
+    "landingPageUrl": "https://winnersenglishacademy.com/",
+    "section": "coaches"
+  },
+  {
+    "company": "Praveen Sundaresh",
+    "slug": "praveen-sundaresh",
+    "category": "Mindset coach · Video and strategy call",
     "sourceAvailable": true,
     "sourceType": "meta-ads-library",
     "creativeCount": 4,
-    "landingPageUrl": "https://rahuldongre.com/free-masterclass-copy/",
+    "landingPageUrl": "https://coach.praveensundaresh.com/training-page",
     "section": "coaches"
   }
 ]
