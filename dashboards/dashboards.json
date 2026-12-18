@@ -225,5 +225,55 @@
     "landingPageUrl": "https://www.brandinghunks.com/",
     "section": "new-agencies",
     "libraryId": "1109683578616075"
+  },
+  {
+    "company": "Acharya Sakshi Sanjeev Thakuur",
+    "slug": "aditya-kundali",
+    "category": "Astrology coach",
+    "sourceAvailable": true,
+    "sourceType": "meta-ads-library",
+    "creativeCount": 3,
+    "landingPageUrl": "https://workshop.adityakundali.com/astrology-360-fb/",
+    "section": "coaches"
+  },
+  {
+    "company": "Dr. Sandeep Gupta",
+    "slug": "sandeep-gupta",
+    "category": "Finance coach",
+    "sourceAvailable": true,
+    "sourceType": "meta-ads-library",
+    "creativeCount": 4,
+    "landingPageUrl": "https://event.wealthysandeep.com/lp.html",
+    "section": "coaches"
+  },
+  {
+    "company": "UnderStand UPSC",
+    "slug": "understand-upsc",
+    "category": "UPSC training coach",
+    "sourceAvailable": true,
+    "sourceType": "meta-ads-library",
+    "creativeCount": 4,
+    "landingPageUrl": "https://understandupsc.com/mad-x/",
+    "section": "coaches"
+  },
+  {
+    "company": "Subhash Kartik",
+    "slug": "subhash-kartik",
+    "category": "Spoken English coach",
+    "sourceAvailable": true,
+    "sourceType": "meta-ads-library",
+    "creativeCount": 4,
+    "landingPageUrl": "https://subhashkartik.com/3-days-spoken-english/",
+    "section": "coaches"
+  },
+  {
+    "company": "Dr. Meghana Dikshit",
+    "slug": "meghana-dikshit",
+    "category": "Mindset coach",
+    "sourceAvailable": true,
+    "sourceType": "meta-ads-library",
+    "creativeCount": 4,
+    "landingPageUrl": "https://sgacademy.in/usb/",
+    "section": "coaches"
   }
 ]
