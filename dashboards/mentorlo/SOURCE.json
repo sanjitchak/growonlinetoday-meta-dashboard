@@ -1,0 +1,66 @@
+{
+  "company": "Mentorlo",
+  "website": "https://www.mentorlo.com/",
+  "sourceType": "meta-ads-library",
+  "performance": "Account IDs and performance are modeled planning data. The date range rolls to the last calendar month. Ads were observed separately on 18 December 2026 and may have started after the reporting period. Edits stay in this browser.",
+  "creatives": [
+    {
+      "page": "Mentorlo",
+      "libraryId": "2769162660220584",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=2769162660220584",
+      "observedDate": "2026-12-18",
+      "startedRunning": "2026-12-12",
+      "copy": "📚 Preparing for UPSC? Stop Studying Without a Strategy!\n\nGet everything you need for smarter preparation under one roof! 🎯\n\n✅ 1:1 Mentorship\n✅ Mock Tests\n✅ Deep Analytics\n✅ Personalized Study Plans\n\n💡 Prepare with clarity. Improve with insights. Move closer to your dream!\n\n🚀 Join Mentorlo Today!",
+      "headline": "🚀 Join Mentorlo Today!",
+      "description": "Free Demo Class",
+      "cta": "BOOK_NOW",
+      "url": "https://www.mentorlo.com/",
+      "image": "2769162660220584.jpg"
+    },
+    {
+      "page": "Mentorlo",
+      "libraryId": "2649826455496418",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=2649826455496418",
+      "observedDate": "2026-12-18",
+      "startedRunning": "2026-12-14",
+      "copy": "📚 Preparing for UPSC? Stop Studying Without a Strategy!\n\nGet everything you need for smarter preparation under one roof! 🎯\n\n✅ 1:1 Mentorship\n✅ Mock Tests\n✅ Deep Analytics\n✅ Personalized Study Plans\n\n💡 Prepare with clarity. Improve with insights. Move closer to your dream!\n\n🚀 Join Mentorlo Today!",
+      "headline": "",
+      "description": "",
+      "cta": "",
+      "url": "https://www.mentorlo.com/",
+      "image": "2649826455496418.jpg"
+    },
+    {
+      "page": "Mentorlo",
+      "libraryId": "1937697660730720",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=1937697660730720",
+      "observedDate": "2026-12-18",
+      "startedRunning": "2026-12-12",
+      "copy": "📚 Preparing for UPSC? Stop Studying Without a Strategy!\n\nGet everything you need for smarter preparation under one roof! 🎯\n\n✅ 1:1 Mentorship\n✅ Mock Tests\n✅ Deep Analytics\n✅ Personalized Study Plans\n\n💡 Prepare with clarity. Improve with insights. Move closer to your dream!\n\n🚀 Join Mentorlo Today!",
+      "headline": "🚀 Join Mentorlo Today!",
+      "description": "Free Demo Class",
+      "cta": "BOOK_NOW",
+      "url": "https://www.mentorlo.com/",
+      "image": "1937697660730720.jpg"
+    },
+    {
+      "page": "Mentorlo",
+      "libraryId": "1146405564824526",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=1146405564824526",
+      "observedDate": "2026-12-18",
+      "startedRunning": "2026-12-12",
+      "copy": "📚 Preparing for UPSC? Stop Studying Without a Strategy!\n\nGet everything you need for smarter preparation under one roof! 🎯\n\n✅ 1:1 Mentorship\n✅ Mock Tests\n✅ Deep Analytics\n✅ Personalized Study Plans\n\n💡 Prepare with clarity. Improve with insights. Move closer to your dream!\n\n🚀 Join Mentorlo Today!",
+      "headline": "🚀 Join Mentorlo Today!",
+      "description": "Free Demo Class",
+      "cta": "BOOK_NOW",
+      "url": "https://www.mentorlo.com/",
+      "image": "1146405564824526.jpg"
+    }
+  ],
+  "media": {
+    "assets/company-media/3-image.jpg": "43cfdc2cb99dc5fa102785d82f13216dc8b24c4822ac59536024476dddb5e555",
+    "assets/company-media/2-image.jpg": "6b042f88dcfc0e847968d9f1996e33ced97ccbfe45ffbc8de69dbe3145c26a5d",
+    "assets/company-media/1-image.jpg": "5841aabdfce9ccbf1d5bf6625bd78f379d83b7b5af60a50be770e64de9dbf961",
+    "assets/company-media/0-image.jpg": "0952d1afe39b3bc15d73877b07572b540bfa52ef849b91f06f08bfac44decfb7"
+  }
+}
