@@ -234,7 +234,21 @@
     "sourceType": "meta-ads-library",
     "creativeCount": 4,
     "landingPageUrl": "https://astrosutrabymegha.com/appointment/",
-    "section": "coaches"
+    "section": "coaches",
+    "niche": "Astrology",
+    "modeledSpend": 151321
+  },
+  {
+    "company": "Stutie Gupta",
+    "slug": "stutie-gupta",
+    "category": "Astrology · Private clarity call",
+    "sourceAvailable": true,
+    "sourceType": "meta-ads-library",
+    "creativeCount": 4,
+    "landingPageUrl": "https://stutiegupta.com/",
+    "section": "coaches",
+    "niche": "Astrology",
+    "modeledSpend": 111708
   },
   {
     "company": "Meenakshi Srivastava",
@@ -244,7 +258,21 @@
     "sourceType": "meta-ads-library",
     "creativeCount": 4,
     "landingPageUrl": "https://nlpwithmeenakshi.com/dd-call-v3/",
-    "section": "coaches"
+    "section": "coaches",
+    "niche": "Finance",
+    "modeledSpend": 212004
+  },
+  {
+    "company": "Santosh Kaware",
+    "slug": "santosh-kaware",
+    "category": "Finance · Business finance discovery call",
+    "sourceAvailable": true,
+    "sourceType": "meta-ads-library",
+    "creativeCount": 3,
+    "landingPageUrl": "https://cfo.santoshkaware.com/free-discovery-call/",
+    "section": "coaches",
+    "niche": "Finance",
+    "modeledSpend": 175371
   },
   {
     "company": "Mentorlo",
@@ -254,7 +282,21 @@
     "sourceType": "meta-ads-library",
     "creativeCount": 4,
     "landingPageUrl": "https://www.mentorlo.com/",
-    "section": "coaches"
+    "section": "coaches",
+    "niche": "UPSC",
+    "modeledSpend": 300111
+  },
+  {
+    "company": "Sagar Bhagat",
+    "slug": "sagar-bhagat",
+    "category": "UPSC · UPSC mentorship call",
+    "sourceAvailable": true,
+    "sourceType": "meta-ads-library",
+    "creativeCount": 3,
+    "landingPageUrl": "https://mentorforupsc.com/",
+    "section": "coaches",
+    "niche": "UPSC",
+    "modeledSpend": 126043
   },
   {
     "company": "Achilles Centre of English",
@@ -264,7 +306,21 @@
     "sourceType": "meta-ads-library",
     "creativeCount": 3,
     "landingPageUrl": "https://learn.theaceclan.com/vsl-479967",
-    "section": "coaches"
+    "section": "coaches",
+    "niche": "English",
+    "modeledSpend": 83768
+  },
+  {
+    "company": "Clapingo Skills",
+    "slug": "clapingo-skills",
+    "category": "English · Live 1:1 English session",
+    "sourceAvailable": true,
+    "sourceType": "meta-ads-library",
+    "creativeCount": 4,
+    "landingPageUrl": "https://fluency.clapingo.com/fb",
+    "section": "coaches",
+    "niche": "English",
+    "modeledSpend": 202708
   },
   {
     "company": "Praveen Sundaresh",
@@ -274,6 +330,20 @@
     "sourceType": "meta-ads-library",
     "creativeCount": 4,
     "landingPageUrl": "https://coach.praveensundaresh.com/training-page",
-    "section": "coaches"
+    "section": "coaches",
+    "niche": "Mindset",
+    "modeledSpend": 180069
+  },
+  {
+    "company": "Priyanka Yadav",
+    "slug": "priyanka-yadav",
+    "category": "Mindset · 1:1 clarity call",
+    "sourceAvailable": true,
+    "sourceType": "meta-ads-library",
+    "creativeCount": 4,
+    "landingPageUrl": "https://priyanka.getyourclarity.com/optin-662931",
+    "section": "coaches",
+    "niche": "Mindset",
+    "modeledSpend": 98468
   }
 ]

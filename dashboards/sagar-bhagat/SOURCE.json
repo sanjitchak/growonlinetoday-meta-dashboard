@@ -1,0 +1,53 @@
+{
+  "company": "Sagar Bhagat",
+  "website": "https://mentorforupsc.com/",
+  "sourceType": "meta-ads-library",
+  "performance": "Account IDs and performance are modeled planning data. The date range rolls to the last calendar month. Ads were observed separately on 18 December 2026 and may have started after the reporting period. Edits stay in this browser.",
+  "creatives": [
+    {
+      "page": "UPSCwithSagar",
+      "libraryId": "996390983529877",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=996390983529877",
+      "observedDate": "2026-12-18",
+      "startedRunning": "2026-11-17",
+      "copy": "Out of the 11 students I mentored for Mains this year, 3 have cleared it.\n\nShachi Gupta\nShubhanivas Jilukara\nChandrakanta Singh\n\nShachi and Shubhanivas have been with me for 2+ years. Seeing the work pay off feels really rewarding.\n\nCongratulations to all three. 👏\n\nFrom tomorrow, interview prep begins. And this time, we're aiming for a top 100 rank. 🎯",
+      "headline": "UPSCwithSagar",
+      "description": "",
+      "cta": "LEARN_MORE",
+      "url": "https://mentorforupsc.com/",
+      "video": "996390983529877.mp4"
+    },
+    {
+      "page": "UPSCwithSagar",
+      "libraryId": "1197257036321488",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=1197257036321488",
+      "observedDate": "2026-12-18",
+      "startedRunning": "2026-12-14",
+      "copy": "Do you want help with your preparation?",
+      "headline": "1:1 UPSC Mentorship with Sagar Bhagat",
+      "description": "You do not need more content. You need someone tracking you daily. Personalised CSE mentorship, ₹2,500 per month.",
+      "cta": "SEE_DETAILS",
+      "url": "https://mentorforupsc.com/",
+      "image": "1197257036321488.jpg"
+    },
+    {
+      "page": "UPSCwithSagar",
+      "libraryId": "2174226839858436",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=2174226839858436",
+      "observedDate": "2026-12-18",
+      "startedRunning": "2026-12-14",
+      "copy": "UPSC Mentorship 2027-28",
+      "headline": "Do you wnat to be consistent?",
+      "description": "Checkout the details",
+      "cta": "SEE_DETAILS",
+      "url": "https://mentorforupsc.com/",
+      "image": "2174226839858436.jpg"
+    }
+  ],
+  "media": {
+    "assets/company-media/2-image.jpg": "a941404050893b895a6205b3af8a67f7ed8b18e0441db60ec8ca498e9a0213e5",
+    "assets/company-media/0-video.mp4": "58ca73bbf1fda378c9975c1cdb508e42759789d9e1c2bfbb8d4f8ad86d6858e4",
+    "assets/company-media/1-image.jpg": "fe3c52c3b6f3988091a2693db05efbd792a3ded89562a9b03883a4a4c4c99ce1",
+    "assets/company-media/0-image.jpg": "81ed67991799bae684df3711f5f9e3f26978837bf894b194ab40e70c76fa0789"
+  }
+}

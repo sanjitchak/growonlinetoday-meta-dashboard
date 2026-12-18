@@ -1,0 +1,70 @@
+{
+  "company": "Clapingo Skills",
+  "website": "https://fluency.clapingo.com/fb",
+  "sourceType": "meta-ads-library",
+  "performance": "Account IDs and performance are modeled planning data. The date range rolls to the last calendar month. Ads were observed separately on 18 December 2026 and may have started after the reporting period. Edits stay in this browser.",
+  "creatives": [
+    {
+      "page": "Clapingo SKills",
+      "libraryId": "2532008353960346",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=2532008353960346",
+      "observedDate": "2026-12-18",
+      "startedRunning": "2026-09-21",
+      "copy": "Have good ideas but struggle to explain them? 💼\n✅ 1-on-1 live English session\n✅ Personal fluency plan\n✅ Demo at just ₹9\nStart speaking like a leader.",
+      "headline": "",
+      "description": "",
+      "cta": "",
+      "url": "https://fluency.clapingo.com/fb",
+      "video": "2532008353960346.mp4"
+    },
+    {
+      "page": "Clapingo SKills",
+      "libraryId": "4834821000110281",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=4834821000110281",
+      "observedDate": "2026-12-18",
+      "startedRunning": "2026-09-21",
+      "copy": "Have good ideas but struggle to explain them? 💼\n✅ 1-on-1 live English session\n✅ Personal fluency plan\n✅ Demo at just ₹9\nStart speaking like a leader.",
+      "headline": "1-on-1 English Demo @₹9",
+      "description": "(4.5⭐⭐⭐⭐⭐)Trusted by 1M+ Professionals",
+      "cta": "BOOK_NOW",
+      "url": "https://fluency.clapingo.com/fb",
+      "video": "4834821000110281.mp4"
+    },
+    {
+      "page": "Clapingo SKills",
+      "libraryId": "1125116523200784",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=1125116523200784",
+      "observedDate": "2026-12-18",
+      "startedRunning": "2026-09-21",
+      "copy": "Have good ideas but struggle to explain them? 💼\n✅ 1-on-1 live English session\n✅ Personal fluency plan\n✅ Demo at just ₹9\nStart speaking like a leader.",
+      "headline": "",
+      "description": "",
+      "cta": "",
+      "url": "https://fluency.clapingo.com/fb",
+      "video": "1125116523200784.mp4"
+    },
+    {
+      "page": "Clapingo SKills",
+      "libraryId": "909482472015738",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=909482472015738",
+      "observedDate": "2026-12-18",
+      "startedRunning": "2026-09-21",
+      "copy": "Have good ideas but struggle to explain them? 💼\n✅ 1-on-1 live English session\n✅ Personal fluency plan\n✅ Demo at just ₹9\nStart speaking like a leader.",
+      "headline": "",
+      "description": "",
+      "cta": "",
+      "url": "https://fluency.clapingo.com/fb",
+      "video": "909482472015738.mp4"
+    }
+  ],
+  "media": {
+    "assets/company-media/1-video.mp4": "fca32ca00fabfec299c865318c9e6f9240d6d4d023bda4cee68591cf5dc41cdb",
+    "assets/company-media/3-image.jpg": "6ae9d1c713b7953da43572da1c676f6e39e2add98796b3c0e9288ba99b1d5e0c",
+    "assets/company-media/2-image.jpg": "fdda61fa3ec9e5912731b3cb1e9291cb9a3852e124e0ff16ebf460b1f6bb97a6",
+    "assets/company-media/0-video.mp4": "35daafb9a2b76e93b86e4d46d732b9ea315688f30bdbd98bf9d7be4254026d83",
+    "assets/company-media/3-video.mp4": "fd0aeb5742970cc0c4fa1b69af2e146b9e58e6e962bbbe51fbef0673c169424b",
+    "assets/company-media/1-image.jpg": "cd94e0f52abf249a84d1b7a4e4d42821b6a4c88c481bd82662dd592e7b1fe6b7",
+    "assets/company-media/0-image.jpg": "9f5aef2314f73a22aadda58aacec3d5327fe75149038c20511eb1d7920beade7",
+    "assets/company-media/2-video.mp4": "341419c55ffb202afe1060cd5ba22e1c11b3cc4ac4aecd19a5325681d7d42337"
+  }
+}
